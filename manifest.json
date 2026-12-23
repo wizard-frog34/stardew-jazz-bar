@@ -1,0 +1,25 @@
+{
+  "name": "Бар «Алая Лента»",
+  "short_name": "Алая Лента",
+  "description": "Уютный джаз-бар в стиле Stardew Valley с 10 мелодиями, коктейлями, мини-играми и заснеженным лесом.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#14080a",
+  "theme_color": "#1a0b0e",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
